@@ -1,0 +1,29 @@
+{
+  "name": "css-sync-tool",
+  "version": "1.0.0",
+  "description": "Sync CSS changes from browser DevTools to local source files",
+  "main": "server/index.js",
+  "bin": {
+    "css-sync": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js --dev"
+  },
+  "keywords": [
+    "css",
+    "devtools",
+    "sync",
+    "vue",
+    "sourcemap"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.14.2",
+    "source-map": "^0.7.4",
+    "css-tree": "^2.3.1",
+    "express": "^4.18.2",
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2"
+  }
+}

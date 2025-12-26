@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(mkdir:*)",
+      "Bash(dir:*)",
+      "Bash(node generate-icons.js:*)",
+      "Bash(del \"D:\\\\desktop\\\\test\\\\css-sync-tool\\\\extension\\\\content.js\")",
+      "Bash(node bin/cli.js:*)"
+    ]
+  }
+}
